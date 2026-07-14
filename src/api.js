@@ -1,4 +1,4 @@
-const API_URL = "https://user-backend-1-9thf.onrender.com/api/water";
+const API_URL = "https://user-backend-2-ixss.onrender.com";
 
 export async function getWaterLogs() {
   const response = await fetch(API_URL);
